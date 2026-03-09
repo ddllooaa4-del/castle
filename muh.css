@@ -1,0 +1,120 @@
+html, body {
+   background-color: #1a1a1a;
+   margin: 0;
+   height: 100%;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+  flex-direction: column;
+}
+.main {
+    display: flex;
+    margin-top:-100px;
+    background-color: rgb(0, 0, 0);
+    width: 80vw; height: 13vh;
+    flex-direction: column;
+}
+.header {
+    display: flex;
+    margin-top: 10px;
+    font-size: 50px;
+    color: darkred;
+    justify-content: center;
+    align-items: center;
+}
+.runner {
+    display: flex;
+    font-size: 30px;
+    color: grey;
+    justify-content: center;
+    align-items: center;
+      text-shadow: 
+        0 0 5px #fff, 
+        0 0 10px #fff, 
+        0 0 15px #fff, 
+        0 0 20px #ff0040, 
+        0 0 35px #ff0040,
+        0 0 40px #ff0040;
+    animation: flicker 2s infinite alternate;
+}
+@keyframes flicker {
+    0% {
+        text-shadow: 
+            0 0 5px #fff, 
+            0 0 10px #fff, 
+            0 0 15px #fff, 
+            0 0 20px #ff0040, 
+            0 0 35px #ff0040,
+            0 0 40px #ff0040;
+    }
+    18%, 22% {
+        text-shadow: none;
+    }
+    25%, 53%, 57% {
+        text-shadow: 
+            0 0 5px #fff, 
+            0 0 10px #fff, 
+            0 0 15px #fff, 
+            0 0 20px #ff0040, 
+            0 0 35px #ff0040,
+            0 0 40px #ff0040;
+    }
+    20%, 24%, 55% {
+        text-shadow: none;
+    }
+    100% {
+        text-shadow: 
+            0 0 5px #fff, 
+            0 0 10px #fff, 
+            0 0 15px #fff, 
+            0 0 20px #ff0040, 
+            0 0 35px #ff0040,
+            0 0 40px #ff0040;
+    }
+}
+.mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(126, 4, 4);
+    width: 80vw; 
+    height: 3vh;
+    overflow: hidden;
+    font-size: 15px;
+    font-weight: bold;
+    color: #fff;
+    font-family: monospace;
+   
+}
+
+.mark span {
+    display: block;
+    white-space: nowrap;
+    animation: marquee 12s linear infinite;
+}
+@keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+.image {
+    display: flex;
+  margin-top: 30px;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.undertext {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 15spx;
+    color: grey;
+}
+.heh {
+    color: gray;
+    font-size: 9px;
+}
+* {
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='28' viewBox='0 0 20 28'><text x='10' y='20' font-family='serif,Georgia' font-size='22' font-weight='bold' text-anchor='middle' fill='%23ff0040'>†</text><text x='10' y='10' font-size='16' font-weight='bold' fill='%23ff0040'>†</text></svg>"), crosshair;
+}
